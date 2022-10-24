@@ -22,9 +22,9 @@ Compare two given images
 
 * **imageA**: String (path) or Buffer of image file
 * **imageB**: String (path) or buffer of image file
-* **options**: ComparisonOptions
+* **options**: [ComparisonOptions](https://github.com/myur4/tamayo/wiki/API-Docs#comparisonoptions)
 
-> returns `DistanceResult`
+> returns [DistanceResult](https://github.com/myur4/tamayo/wiki/API-Docs#distanceresult)
 ```ts
 const result = await compare(imageA, imageB, options);
 ```
@@ -36,9 +36,9 @@ Compare two given images
 
 * **hashA**: String (hash)
 * **hashB**: String (hash)
-* **options**: ComparisonOptions
+* **options**: [ComparisonOptions](https://github.com/myur4/tamayo/wiki/API-Docs#comparisonoptions)
 
-> returns `DistanceResult`
+> returns  [DistanceResult](https://github.com/myur4/tamayo/wiki/API-Docs#distanceresult)
 ```ts
 const result = await compareHash(imageA, imageB);
 ```
