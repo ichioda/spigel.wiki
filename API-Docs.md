@@ -58,6 +58,7 @@ const result = await compareHash(imageA, imageB);
 | > 5 < 10 | "low similarity"  |
 | > 10     | "different"       |
 
+TypeScript representation:
 ```ts
 type ComparisonOptions  = {
 algorithm:  'phash' | 'dhash';
@@ -65,5 +66,18 @@ humanize?: boolean;
 };
 ```
 
-### Comparison
+### DistanceResult
+![Interface](https://i.imgur.com/CyN9HgQ.png)
 
+- distance: `number` or `string`
+- hashes:
+   - hashA: Calculated hash from imageA
+   - hashB: Calculated hash from imageB
+
+TypeScript representation:
+```ts
+export type DistanceResult  = {
+distance: number | string;
+hashes?: { hashA: string; hashB: string };
+};
+```
