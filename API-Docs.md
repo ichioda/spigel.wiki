@@ -45,7 +45,7 @@ const result = await compareHash(imageA, imageB);
 # Types
 
 ### ComparisonOptions
-![Interface](https://i.imgur.com/CyN9HgQ.png)
+![Type](https://i.imgur.com/CyN9HgQ.png)
 
  - algorithm:  which algorithm will be used to hash and compare the images
  - humanize (_optional_): if true, the `distance` (int) will be resolved into a `string` which displays simple texts to define the semelliance level detected in the comparison using the parameters defined in this table:
@@ -66,9 +66,11 @@ humanize?: boolean;
 ```
 
 ### DistanceResult
-![Interface](https://i.imgur.com/CyN9HgQ.png)
+![Type](https://i.imgur.com/CyN9HgQ.png)
 
-- distance: `number` or `string`
+> Lower distance means higher similarity, which 0 is considered identical.
+
+- distance: `number` or `string` 
 - hashes:
    - hashA: Calculated hash from imageA
    - hashB: Calculated hash from imageB
