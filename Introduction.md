@@ -1,7 +1,7 @@
 <div align="center">
   <h1>
     <br>
-   Tamayo 
+   Hikaku
     <br>
   </h1>
   <h4>The fastest image comparison lib for Node.js</h4>
