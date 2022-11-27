@@ -11,7 +11,7 @@ Hash an image according to the provided algorithm
 > returns `string`
 
 ```ts
-const hash = await hash(image, algorithm);
+const hash = await hikaku.hash(image, algorithm);
 ```
 
 ### compare();
@@ -25,7 +25,7 @@ Compare two given images
 
 > returns [DistanceResult](https://github.com/myur4/tamayo/wiki/API-Docs#distanceresult)
 ```ts
-const result = await compare(imageA, imageB, options);
+const result = await hikaku.compare(imageA, imageB, options);
 ```
 
 ### compareHash();
@@ -39,7 +39,7 @@ Compare two given images
 
 > returns  [DistanceResult](https://github.com/myur4/tamayo/wiki/API-Docs#distanceresult)
 ```ts
-const result = await compareHash(imageA, imageB);
+const result = await hikaku.compareHash(imageA, imageB);
 ```
 
 # Types
